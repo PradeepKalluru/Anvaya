@@ -35,12 +35,16 @@ header.premium-ready .brand svg{filter:drop-shadow(0 1px 2px #000);}
 header.premium-ready #languagePicker{background:rgba(9,9,9,.35)!important;}
 header.premium-ready #languagePicker option{background:#090909;color:#dfc08a;}
 
-/* Keep clipped metallic lettering bright; text shadows obscure transparent glyphs. */
-html body header.premium-ready .brand strong{
-  color:#DFC08A!important;
-  background:linear-gradient(110deg,#C5A063 0%,#DFC08A 28%,#FFF0C2 48%,#DFC08A 70%,#C5A063 100%)!important;
-  -webkit-background-clip:text!important;background-clip:text!important;
-  -webkit-text-fill-color:transparent!important;
-  text-shadow:none!important;opacity:1!important;
-  filter:drop-shadow(0 1px 1px rgba(0,0,0,.65));
+/* Reliable wordmark: solid opaque gold, independent of gradient clipping. */
+html body header .brand strong,
+html body header.premium-ready .brand strong {
+  color: #F2D49A !important;
+  -webkit-text-fill-color: #F2D49A !important;
+  background: none !important;
+  background-clip: border-box !important;
+  -webkit-background-clip: border-box !important;
+  text-shadow: 0 1px 2px #090909 !important;
+  filter: none !important;
+  opacity: 1 !important;
+  mix-blend-mode: normal !important;
 }
