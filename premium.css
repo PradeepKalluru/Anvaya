@@ -8,7 +8,7 @@
 
 /* Persistent navigation; spacer preserves the original hero layout. */
 html{scroll-padding-top:calc(var(--anvaya-header-height,90px) + 12px)}
-html body header.premium-ready{position:fixed!important;inset:0 0 auto!important;width:100%;z-index:1000;box-sizing:border-box;background:#090909f5;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid #dfc08a30;box-shadow:0 5px 24px #0003;padding:12px 4%!important;gap:12px!important;align-items:center;}
+html body header.premium-ready{position:fixed!important;inset:0 0 auto!important;width:100%;z-index:1000;box-sizing:border-box;background:rgba(9,9,9,.30)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid #dfc08a24;box-shadow:none;padding:12px 4%!important;gap:12px!important;align-items:center;}
 .anvaya-header-spacer{flex:none;height:var(--anvaya-header-height,90px);pointer-events:none;}
 html body .intro{z-index:2000;}
 header.premium-ready nav a{color:#dfc08a;text-decoration:none;}
@@ -28,3 +28,9 @@ header.premium-ready nav a[aria-current=page]{color:#fff0c2!important;}
 header.premium-ready nav a[aria-current=page]:after{display:block!important;bottom:2px;left:24%;right:24%;height:1px;}
 header .premium-menu{display:none!important;}
 }
+
+/* Transparent glass header: contrast concentrated around lettering. */
+header.premium-ready nav a,header.premium-ready .brand strong,header.premium-ready .brand small,header.premium-ready #languagePicker{text-shadow:0 1px 2px #000,0 0 5px #000,0 0 9px #000b;}
+header.premium-ready .brand svg{filter:drop-shadow(0 1px 2px #000);}
+header.premium-ready #languagePicker{background:rgba(9,9,9,.35)!important;}
+header.premium-ready #languagePicker option{background:#090909;color:#dfc08a;}
