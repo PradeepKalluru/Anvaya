@@ -1,5 +1,3 @@
-ANVAYA website preview
-Open index.html or serve this folder with python -m http.server 8000. Upload the contents of this folder to the GitHub Pages root.
-Six linked pages, shared CSS and JavaScript. Existing translation dictionaries retained; some secondary content remains English. Contact forms are previews only; no messages are sent. Sample portfolio artwork and achievement placeholders are not verified projects.
-
-Branding update: favicon and social preview added to all six pages. Before deployment replace the relative og:image and twitter:image values with the absolute public HTTPS URL of anvaya-social-preview.png. Social platforms may cache previews.
+ANVAYA Phase 1 & 2 upgrade
+Upload all files at repository root, replacing existing files. Keep the PNG v2 and both premium assets. Preview through GitHub Pages; the homepage is index.html but navigation uses ./ .
+Existing approved artwork and illustrative concepts retained. Cinema Wall and interactive scene hotspots are demonstrations, not real campaigns. Contact remains a preview only. Shared dictionaries consolidated; complete native-language and accessibility review still required. Browser execution blocked in build environment; test navigation, mobile menu, gallery, hotspot dialogs, language switching and contact preview after deployment. SEO metadata and sitemap added; Search Console submission not performed. No outgoing navigation interception added.
